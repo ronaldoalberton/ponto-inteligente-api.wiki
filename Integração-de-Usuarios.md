@@ -1,4 +1,5 @@
 **Integração Cadastro de Usuários**
+
 **URL** _/cadastro/usuario_
 
 | Parâmetro | Documentação | Tipo de Dado |
