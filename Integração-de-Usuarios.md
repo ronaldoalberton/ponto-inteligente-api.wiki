@@ -1,13 +1,13 @@
-**Integração Cadstro de Usuários**
+**Integração Cadastro de Usuários**
 
-_URL: /cadastro/usuario_
+/cadastro/usuario
 
 | Parâmetro | Documentação | Tipo de Dado |
 | --------- | ------------ | ------------ |
-|codigo_usuario|Código do usuário|inteiro8|
-|nome_usuario|Nome do usuário|varchar(255)8|
-|nome_login|Login do usuário|varchar(10)8|
-|senha|Senha do usuário|varchar(10)8|
-|tipo_usuario|Tipo usuario(O-Operador,G-Gerente)|varchar(1)8|
-|tipo_usuario_teste|Tipo usuario(O-Operador,G-Gerente)|varchar(1)8|
+|codigo_usuario|Código do usuário|inteiro|
+|nome_usuario|Nome do usuário|varchar(255)|
+|nome_login|Login do usuário|varchar(10)|
+|senha|Senha do usuário|varchar(10)|
+|tipo_usuario|Tipo usuario(O-Operador,G-Gerente)|varchar(1)|
+|tipo_usuario_teste|Tipo usuario(O-Operador,G-Gerente)|varchar(1)|
 
