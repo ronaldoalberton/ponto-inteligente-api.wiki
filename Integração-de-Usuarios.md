@@ -4,10 +4,9 @@
 
 | Parâmetro | Documentação | Tipo de Dado |
 | --------- | ------------ | ------------ |
-|codigo_usuario|Código do usuário|inteiro|
-|nome_usuario|Nome do usuário|varchar(255)|
-|nome_login|Login do usuário|varchar(10)|
-|senha|Senha do usuário|varchar(10)|
-|tipo_usuario|Tipo usuario(O-Operador,G-Gerente)|varchar(1)|
-|tipo_usuario_teste|Tipo usuario(O-Operador,G-Gerente)|varchar(1)|
+|cod_usuario|Código do usuário|inteiro|
+|cod_empresa|Código da empresa relacionada ao usuário|inteiro|
+|senha|Senha para acesso ao CISSBox|texto(10)|
+|inativo|Indica se o usuário está ativo ou não [T-Inativo, F-Ativo]|texto(1)|
+|tipo_usuario|Perfil do usuário [G-Gerente, O-Operadaor]|texto(1)|
 
