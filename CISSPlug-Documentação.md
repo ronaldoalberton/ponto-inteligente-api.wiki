@@ -2,9 +2,8 @@ O serviço CISSPlug é bla bla bla
 
 **Serviços de Integração**
 
-
 | Parâmetro | Documentação | Tipo de Dado |
 | --------- | ------------ | ------------ |
-|codigo_usuario|Cadastro de Usuár|inteiro|
-|nome_usuario|teste|varchar(255)|
+|codigo_usuario|Código do usuário|inteiro|
+|nome_usuario|Nome do usuário|varchar(255)|
 
