@@ -1,9 +1,9 @@
 **Serviços de Integração**
 
 
-| header 1 | header 2 |
-| -------- | -------- |
-| cell 1   | cell 2   |
-| cell 3   | cell 4   |
+| Parâmetro | Documentação | Tipo de Dado |
+| -------- | -------- |-------|
+| cell 1   | cell 2   | Inteiro|
+| cell 3   | cell 4   | Varchar(255) |
 
 [You can use numbers for reference-style link definitions][1]
