@@ -6,4 +6,5 @@ O serviço CISSPlug é bla bla bla
 | --------- | ------------ | ------------ |
 |codigo_usuario|Código do usuário|inteiro|
 |nome_usuario|Nome do usuário|varchar(255)|
+|login_usuario|Login do usuário|varchar(255)|
 
