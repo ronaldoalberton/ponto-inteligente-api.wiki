@@ -1,12 +1,13 @@
-O servi√ßo CISSPlug √© bla bla bla
+O serviÁo CISSPlug È bla bla bla
 
-**Servi√ßos de Integra√ß√£o**
+**ServiÁos de IntegraÁ„o**
 
-| Par√¢metro | Documenta√ß√£o | Tipo de Dado |
+| Par‚metro | DocumentaÁ„o | Tipo de Dado |
 | --------- | ------------ | ------------ |
-|codigo_usuario|C√≥digo do usu√°rio|inteiro|
-|nome_usuario|Nome do usu√°rio|varchar(255)|
-|nome_login|Login do usu√°rio|varchar(10)|
-|senha|Senha do usu√°rio|varchar(10)|
+|codigo_usuario|CÛdigo do usu·rio|inteiro|
+|nome_usuario|Nome do usu·rio|varchar(255)|
+|nome_login|Login do usu·rio|varchar(10)|
+|senha|Senha do usu·rio|varchar(10)|
 |tipo_usuario|Tipo usuario(O-Operador,G-Gerente)|varchar(1)|
+|tipo_usuario_teste|Tipo usuario(O-Operador,G-Gerente)|varchar(1)|
 
