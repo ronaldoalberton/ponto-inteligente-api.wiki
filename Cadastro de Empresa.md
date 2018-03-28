@@ -9,7 +9,7 @@
 |cnpj|CNPJ da empresa|texto(14)|
 |inscricao_estadual|Inscrição estadual|texto(16)|
 |uf|UF da empresa|texto(2)|
-|cod_cidade|Código da cidade da empresa|integer|
+|cod_cidade|Código da cidade da empresa|inteiro|
 |descricao_cidade|Descrição da cidade da empresa|texto(200)|
 |endereco|Endereço da empresa|texto(60)|
 |numero_endereco|Número do endereço da empresa|texto(10)|
